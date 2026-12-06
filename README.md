@@ -10,7 +10,7 @@ To begin with, there is only 1 VM in the VMSS. One is the minimum number of VMs 
 
 ![Instances Before Test](instances_BEFORE.png)
 
-The rules are configured so that when the VM instance in the VMSS exceeds 70% of its CPU usage, a new VM instance is added. This is a way of achieving horizontal scaling. When CPU usage drops below 30%, a VM instance is taken away. A "buffer" of 40% between the two limits has been added to prevent instances from constantly spinning up and winding down due to transient fluctuations. 
+The rules are configured so that when the VM instance in the VMSS exceeds an average of 70% of its CPU usage, a new VM instance is added. This is a way of achieving horizontal scaling. When CPU usage drops below 50% of its average, a VM instance is taken away. A "buffer" of 20% between the two limits has been added to prevent instances from constantly spinning up and winding down due to transient fluctuations. 
 
 ![Autoscale Rules](whole-rule.png)
 
